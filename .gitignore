@@ -1,0 +1,32 @@
+# ===== Keil 编译产物 =====
+OBJ/
+*.o
+*.crf
+*.d
+*.dep
+*.axf
+*.hex
+*.htm
+*.lnp
+*.build_log.htm
+ExtDll.iex
+
+# ===== Keil 用户/工程配置（不同机器不同） =====
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+Listings/
+DebugConfig/
+JLinkLog.txt
+JLinkSettings.ini
+*.scvd
+
+# ===== 操作系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== 编辑器 =====
+.vscode/
+.idea/
+*.swp
